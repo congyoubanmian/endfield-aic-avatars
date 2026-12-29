@@ -1,0 +1,256 @@
+{
+  "format": 1,
+  "id": "endfield-aic-avatars",
+  "version": "1.0.0",
+  "name": {
+    "en": "Endfield AIC Operators & Facilities",
+    "zh-CN": "终末地工业 · 干员与设施头像包"
+  },
+  "description": {
+    "en": "16 Endfield Talos-II Bot avatars with 5 live states.",
+    "zh-CN": "16 款塔卫二干员与设施 Bot 头像，全系支持 5 态实时切换。"
+  },
+  "license": "MIT",
+  "avatars": [
+    {
+      "id": "protocol-core",
+      "name": {
+        "en": "Protocol Core",
+        "zh-CN": "协议核心"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/protocol-core/idle.webp",
+        "working": "assets/protocol-core/working.webp",
+        "needs": "assets/protocol-core/needs.webp",
+        "paused": "assets/protocol-core/paused.webp",
+        "done": "assets/protocol-core/done.webp"
+      }
+    },
+    {
+      "id": "orbital-relay",
+      "name": {
+        "en": "80m Orbital Relay",
+        "zh-CN": "80m 轨道中继"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/orbital-relay/idle.webp",
+        "working": "assets/orbital-relay/working.webp",
+        "needs": "assets/orbital-relay/needs.webp",
+        "paused": "assets/orbital-relay/paused.webp",
+        "done": "assets/orbital-relay/done.webp"
+      }
+    },
+    {
+      "id": "telemetry-meter",
+      "name": {
+        "en": "AIC Telemetry Gauge",
+        "zh-CN": "AIC 遥测仪"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/telemetry-meter/idle.webp",
+        "working": "assets/telemetry-meter/working.webp",
+        "needs": "assets/telemetry-meter/needs.webp",
+        "paused": "assets/telemetry-meter/paused.webp",
+        "done": "assets/telemetry-meter/done.webp"
+      }
+    },
+    {
+      "id": "field-terminal",
+      "name": {
+        "en": "Field Terminal",
+        "zh-CN": "前线战术终端"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/field-terminal/idle.webp",
+        "working": "assets/field-terminal/working.webp",
+        "needs": "assets/field-terminal/needs.webp",
+        "paused": "assets/field-terminal/paused.webp",
+        "done": "assets/field-terminal/done.webp"
+      }
+    },
+    {
+      "id": "endministrator",
+      "name": {
+        "en": "Endministrator",
+        "zh-CN": "管理员徽记"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/endministrator/idle.webp",
+        "working": "assets/endministrator/working.webp",
+        "needs": "assets/endministrator/needs.webp",
+        "paused": "assets/endministrator/paused.webp",
+        "done": "assets/endministrator/done.webp"
+      }
+    },
+    {
+      "id": "xiranite-weaver",
+      "name": {
+        "en": "Xiranite Weaver",
+        "zh-CN": "武陵息壤师"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/xiranite-weaver/idle.webp",
+        "working": "assets/xiranite-weaver/working.webp",
+        "needs": "assets/xiranite-weaver/needs.webp",
+        "paused": "assets/xiranite-weaver/paused.webp",
+        "done": "assets/xiranite-weaver/done.webp"
+      }
+    },
+    {
+      "id": "depot-bus",
+      "name": {
+        "en": "Depot Bus",
+        "zh-CN": "仓储巴士调度"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/depot-bus/idle.webp",
+        "working": "assets/depot-bus/working.webp",
+        "needs": "assets/depot-bus/needs.webp",
+        "paused": "assets/depot-bus/paused.webp",
+        "done": "assets/depot-bus/done.webp"
+      }
+    },
+    {
+      "id": "thermal-bank",
+      "name": {
+        "en": "Thermal Bank",
+        "zh-CN": "热能反应池"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/thermal-bank/idle.webp",
+        "working": "assets/thermal-bank/working.webp",
+        "needs": "assets/thermal-bank/needs.webp",
+        "paused": "assets/thermal-bank/paused.webp",
+        "done": "assets/thermal-bank/done.webp"
+      }
+    },
+    {
+      "id": "sentinel-gate",
+      "name": {
+        "en": "Sentinel Gate",
+        "zh-CN": "协议闸门卫士"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/sentinel-gate/idle.webp",
+        "working": "assets/sentinel-gate/working.webp",
+        "needs": "assets/sentinel-gate/needs.webp",
+        "paused": "assets/sentinel-gate/paused.webp",
+        "done": "assets/sentinel-gate/done.webp"
+      }
+    },
+    {
+      "id": "originium-probe",
+      "name": {
+        "en": "Originium Probe",
+        "zh-CN": "源石勘探机"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/originium-probe/idle.webp",
+        "working": "assets/originium-probe/working.webp",
+        "needs": "assets/originium-probe/needs.webp",
+        "paused": "assets/originium-probe/paused.webp",
+        "done": "assets/originium-probe/done.webp"
+      }
+    },
+    {
+      "id": "dijiang-bridge",
+      "name": {
+        "en": "Dijiang Bridge",
+        "zh-CN": "帝江号舰桥"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/dijiang-bridge/idle.webp",
+        "working": "assets/dijiang-bridge/working.webp",
+        "needs": "assets/dijiang-bridge/needs.webp",
+        "paused": "assets/dijiang-bridge/paused.webp",
+        "done": "assets/dijiang-bridge/done.webp"
+      }
+    },
+    {
+      "id": "purifier-unit",
+      "name": {
+        "en": "Purifier Unit",
+        "zh-CN": "三期提纯机"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/purifier-unit/idle.webp",
+        "working": "assets/purifier-unit/working.webp",
+        "needs": "assets/purifier-unit/needs.webp",
+        "paused": "assets/purifier-unit/paused.webp",
+        "done": "assets/purifier-unit/done.webp"
+      }
+    },
+    {
+      "id": "sector-valley",
+      "name": {
+        "en": "Valley IV Outpost",
+        "zh-CN": "四号谷地哨站"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/sector-valley/idle.webp",
+        "working": "assets/sector-valley/working.webp",
+        "needs": "assets/sector-valley/needs.webp",
+        "paused": "assets/sector-valley/paused.webp",
+        "done": "assets/sector-valley/done.webp"
+      }
+    },
+    {
+      "id": "sector-wuling",
+      "name": {
+        "en": "Wuling Waterworks",
+        "zh-CN": "武陵城水网"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/sector-wuling/idle.webp",
+        "working": "assets/sector-wuling/working.webp",
+        "needs": "assets/sector-wuling/needs.webp",
+        "paused": "assets/sector-wuling/paused.webp",
+        "done": "assets/sector-wuling/done.webp"
+      }
+    },
+    {
+      "id": "sector-industrial",
+      "name": {
+        "en": "Industrial Phase III",
+        "zh-CN": "武陵工业三期"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/sector-industrial/idle.webp",
+        "working": "assets/sector-industrial/working.webp",
+        "needs": "assets/sector-industrial/needs.webp",
+        "paused": "assets/sector-industrial/paused.webp",
+        "done": "assets/sector-industrial/done.webp"
+      }
+    },
+    {
+      "id": "sector-dijiang",
+      "name": {
+        "en": "Dijiang Orbital",
+        "zh-CN": "帝江号轨道港"
+      },
+      "mode": "fullBleed",
+      "states": {
+        "idle": "assets/sector-dijiang/idle.webp",
+        "working": "assets/sector-dijiang/working.webp",
+        "needs": "assets/sector-dijiang/needs.webp",
+        "paused": "assets/sector-dijiang/paused.webp",
+        "done": "assets/sector-dijiang/done.webp"
+      }
+    }
+  ]
+}

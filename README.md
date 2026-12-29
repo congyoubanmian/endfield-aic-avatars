@@ -1,6 +1,6 @@
 # Endfield AIC Operators & Facilities (Kettu Avatar Pack)
 
-[简体中文](README.zh-CN.md) · [Theme: Endfield AIC Grid](https://github.com/congyoubanmian/endfield-aic-grid) · [Plugin: Endfield AIC SCADA](https://github.com/congyoubanmian/endfield-aic-scada)
+[简体中文](README.zh-CN.md) · [Theme](https://github.com/congyoubanmian/endfield-aic-grid) · [SCADA Plugin](https://github.com/congyoubanmian/endfield-aic-scada) · [Telemetry Card](https://github.com/congyoubanmian/endfield-aic-telemetry)
 
 An unofficial **Kettu Bot Avatar Pack** inspired by *Arknights: Endfield* — featuring **16 Talos-II operators, isometric industrial hardware units, and panoramic sector crests**, each rendered across **all 5 live Bot operational states** (`idle`, `working`, `needs`, `paused`, `done`).
 
@@ -54,6 +54,7 @@ Every avatar automatically reacts to your Bot's real-time state in Kettu:
 | **[Endfield AIC Grid](https://github.com/congyoubanmian/endfield-aic-grid)** | Theme (`v4.0.0+`) | 70/70 native component slots, 8 animated Talos-II panoramas, 48kHz stereo audio |
 | **[Endfield AIC Grid SCADA](https://github.com/congyoubanmian/endfield-aic-scada)** | Plugin (`v1.0.0+`) | Live `kW` power-grid console, approval gate monitor, quotas & 24h token flux |
 | **[Endfield AIC Operators & Facilities](https://github.com/congyoubanmian/endfield-aic-avatars)** | Avatar Pack (`v1.0.0`) | 16 Bot avatars × 5 operational states (this package) |
+| **[Endfield AIC Grid Telemetry](https://github.com/congyoubanmian/endfield-aic-telemetry)** | Reply Card (`v1.0.0`) | Interactive Talos-II segmented power-grid telemetry reply card |
 
 ## Notice
 

@@ -1,6 +1,6 @@
 # 终末地工业 · 干员与设施头像包 (`endfield-aic-avatars`)
 
-[English](README.md) · [配套主题：终末地工业](https://github.com/congyoubanmian/endfield-aic-grid) · [配套插件：帝江号 AIC 电网 SCADA](https://github.com/congyoubanmian/endfield-aic-scada)
+[English](README.md) · [配套主题](https://github.com/congyoubanmian/endfield-aic-grid) · [配套 SCADA 插件](https://github.com/congyoubanmian/endfield-aic-scada) · [配套遥测卡片](https://github.com/congyoubanmian/endfield-aic-telemetry)
 
 受《明日方舟：终末地》启发打造的 **Kettu Bot 头像包** —— 收录 **16 款塔卫二工业设施、等轴测 3D 硬件与战区徽章头像**，每一款均完整支持 Kettu 的 **5 种实时运行态**（`idle` 待命、`working` 运行、`needs` 待审批、`paused` 暂停、`done` 完成）。
 
@@ -54,6 +54,7 @@
 | **[Endfield AIC Grid](https://github.com/congyoubanmian/endfield-aic-grid)** | 主题（`v4.0.0+`） | 70/70 全槽位原生组件、8 套微动实景全景、48kHz 立体声效 |
 | **[Endfield AIC Grid SCADA](https://github.com/congyoubanmian/endfield-aic-scada)** | 插件（`v1.0.0+`） | 实时 `kW` 电网调度台、待批闸门监控、配额与 24h Token 遥测 |
 | **[Endfield AIC Operators & Facilities](https://github.com/congyoubanmian/endfield-aic-avatars)** | 头像包（`v1.0.0`） | 16 款塔卫二干员与设施 Bot 头像 × 5 态实时反馈（本包） |
+| **[Endfield AIC Grid Telemetry](https://github.com/congyoubanmian/endfield-aic-telemetry)** | 回复卡片（`v1.0.0`） | 对话内可交互 AIC 晶格电表遥测面板 |
 
 ## 声明
 

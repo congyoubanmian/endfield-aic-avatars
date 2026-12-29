@@ -2,13 +2,13 @@
 
 [简体中文](README.zh-CN.md) · [Theme](https://github.com/congyoubanmian/endfield-aic-grid) · [SCADA Plugin](https://github.com/congyoubanmian/endfield-aic-scada) · [Telemetry Card](https://github.com/congyoubanmian/endfield-aic-telemetry)
 
-An unofficial **Kettu Bot Avatar Pack** inspired by *Arknights: Endfield* — featuring **16 Talos-II operators, isometric industrial hardware units, and panoramic sector crests**, each rendered across **all 5 live Bot operational states** (`idle`, `working`, `needs`, `paused`, `done`).
+An unofficial **Kettu Bot Avatar Pack** inspired by *Arknights: Endfield* — featuring **20 Talos-II operators, isometric industrial hardware units, and panoramic sector crests**, all upgraded with **Kettu native 60fps declarative `rig` animations** plus **all 5 live operational states** (`idle`, `working`, `needs`, `paused`, `done`).
 
 <p align="center">
   <img src="assets/icon.png" alt="Endfield AIC Operators & Facilities icon" width="160" />
 </p>
 
-## Included Avatars (16 × 5 Live States = 80 WebP)
+## Included Avatars (20 × 5 Live States = 100 WebP + Native 60fps Rigs)
 
 ### Isometric AIC Hardware Units
 | ID | Name | Role Fit |
@@ -29,6 +29,10 @@ An unofficial **Kettu Bot Avatar Pack** inspired by *Arknights: Endfield* — fe
 | `originium-probe` | Originium Probe | Research, search & knowledge Bot |
 | `dijiang-bridge` | Dijiang Bridge | Multi-host & multi-agent coordinator |
 | `purifier-unit` | Purifier Unit | Refactoring, cleanup & testing Bot |
+| `aic-architect` | AIC Architect | System architecture & design Bot |
+| `xiranite-conduit` | Xiranite Conduit | API, pipeline & data sync Bot |
+| `supply-beacon` | Supply Beacon | Deploy, release & package Bot |
+| `blight-scanner` | Blight Scanner | Bug triage, diagnostics & on-call Bot |
 
 ### Talos-II Sector Panoramas
 | ID | Name | Sector |

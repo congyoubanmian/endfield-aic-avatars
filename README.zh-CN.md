@@ -2,13 +2,13 @@
 
 [English](README.md) · [配套主题](https://github.com/congyoubanmian/endfield-aic-grid) · [配套 SCADA 插件](https://github.com/congyoubanmian/endfield-aic-scada) · [配套遥测卡片](https://github.com/congyoubanmian/endfield-aic-telemetry)
 
-受《明日方舟：终末地》启发打造的 **Kettu Bot 头像包** —— 收录 **16 款塔卫二工业设施、等轴测 3D 硬件与战区徽章头像**，每一款均完整支持 Kettu 的 **5 种实时运行态**（`idle` 待命、`working` 运行、`needs` 待审批、`paused` 暂停、`done` 完成）。
+受《明日方舟：终末地》启发打造的 **Kettu Bot 头像包** —— 收录 **20 款塔卫二工业设施、等轴测 3D 硬件与战区徽章头像**，全系搭载 **Kettu 原生 60fps 声明式 `rig` 活态动画**（实时旋转能量环、呼吸微动、警示闪烁、完成弹跳）并完整覆盖 **5 种实时运行态**（`idle` / `working` / `needs` / `paused` / `done`）。
 
 <p align="center">
   <img src="assets/icon.png" alt="终末地工业头像包图标" width="160" />
 </p>
 
-## 收录清单（16 款 × 5 态 = 80 张 512px WebP）
+## 收录清单（20 款 × 5 态 = 100 张 512px WebP + 60fps 原生 Rig）
 
 ### 等轴测 AIC 核心硬件（4 款）
 | ID | 名称 | 推荐分工 |
@@ -29,6 +29,10 @@
 | `originium-probe` | 源石勘探机 | 调研搜索、文档整理与知识库 Bot |
 | `dijiang-bridge` | 帝江号舰桥 | 多机协同与多智能体项目总管 |
 | `purifier-unit` | 三期提纯机 | 重构清理、测试验证与质量门禁 Bot |
+| `aic-architect` | AIC 架构师 | 系统架构、方案规划与蓝图设计 Bot |
+| `xiranite-conduit` | 暗管传输节点 | API 对接、数据流转与跨端同步 Bot |
+| `supply-beacon` | 空投补给信标 | 构建部署、发版运维与依赖治理 Bot |
+| `blight-scanner` | 侵蚀排障仪 | Bug 诊断、压测监控与告警值班 Bot |
 
 ### 塔卫二战区实景微章（4 款）
 | ID | 名称 | 战区 |
